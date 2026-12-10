@@ -1,4 +1,3 @@
-# Calcio-py
 # ⚽ Calcio Arcade in Python
 
 Un gioco di calcio 2D sviluppato interamente in **Python** con la libreria **Pygame**, progettato per funzionare sia su **smartphone Android** (tramite Pydroid 3 con comandi touch su schermo) sia su **PC**.
