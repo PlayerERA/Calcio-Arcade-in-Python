@@ -1,34 +1,34 @@
-# ⚽ Calcio Arcade in Python
+# Arcade Soccer in Python
+A **2D soccer** game built entirely in **Python** using the Pygame library, designed to run on both **Android smartphones** (via Pydroid 3 with on-screen touch controls) and **PC**.
 
-Un gioco di calcio 2D sviluppato interamente in **Python** con la libreria **Pygame**, progettato per funzionare sia su **smartphone Android** (tramite Pydroid 3 con comandi touch su schermo) sia su **PC**.
+# Key Features 
+• **12 playable teams** (from Serie A, Serie B, and La Liga) with authentic colors and lineups.
+• **Full customization**: edit all player names directly from the menu.
+• **6 tactical formations**: 4-4-2, 4-3-3, 3-5-2, 5-3-2, 4-2-3-1, and 3-4-3.
+• **Rules and officiating**: on-field referee, fouls, and offsides (toggleable on/off), plus adjustable match duration (60s, 90s, 120s).
+• **Zero external assets**: graphics, player animations, referee whistle, and stadium crowd cheers are generated entirely via code.
 
-## ✨ Caratteristiche principali
-- **12 squadre selezionabili** (tra Serie A, Serie B e Liga) con colori e formazioni reali.
-- **Personalizzazione completa:** modifica i nomi di tutti i giocatori direttamente dal menu.
-- **6 moduli tattici:** 4-4-2, 4-3-3, 3-5-2, 5-3-2, 4-2-3-1 e 3-4-3.
-- **Regole e arbitraggio:** presenza dell'arbitro in campo, gestione di falli e fuorigioco (attivabili/disattivabili), durata della partita regolabile (60s, 90s, 120s).
-- **Zero file esterni:** grafica, animazioni dei giocatori, fischietto dell'arbitro e tifo da stadio sono generati interamente via codice.
+# 🎮 Controls
+# 📱 On Smartphone (Touch)
+• **Left Joystick**: move the selected player.
+• **SHOOT**: kick toward the opponent's goal.
+• **PASS**: pass the ball to the best-positioned teammate.
+• **SWITCH**: switch control to the teammate closest to the ball.
 
-## 🎮 Comandi di gioco
+# 💻 On PC (Keyboard)
+• **Arrow Keys / WASD**: move the player.
+• **Spacebar**: shoot on goal.
+• **X / Z**: pass the ball.
+• **C / Tab**: switch player.
+• **P**: pause.
+• **ESC**: open/close the settings menu.
 
-### 📱 Su Smartphone (Touch)
-- **Joystick sinistro:** muovi il giocatore selezionato.
-- **TIRO:** calcia verso la porta avversaria.
-- **PASSA:** passa la palla al compagno meglio posizionato.
-- **CAMBIA:** passa il controllo al compagno più vicino alla palla.
+# 🚀 How to Run
+1. Make sure you have Python installed on your device (on Android, you can use the free Pydroid 3 app).
+2. Install the pygame library.
+3. Download the game file from this repository.
 
-### 💻 Su PC (Tastiera)
-- **Frecce direzionali / WASD:** muovi il giocatore.
-- **Spazio:** tira in porta.
-- **X / Z:** passa la palla.
-- **C / Tab:** cambia giocatore.
-- **P:** pausa.
-- **ESC:** apri/chiudi il menu impostazioni.
+# This is my very first game! Feedback and suggestions are more than welcome — feel free to share ideas or modifications to improve it.
 
-## 🚀 Come avviare il gioco
-1. Assicurati di avere **Python** installato sul tuo dispositivo (su Android puoi usare l'app gratuita **Pydroid 3**).
-2. Installa la libreria `pygame`
-3. Scarica il file del gioco da questo repository.
-   
-## 📄 Licenza
-Questo progetto è distribuito sotto licenza **MIT** — libero da scaricare, giocare e modificare.
+# 📄 License
+This project is distributed under the MIT license — free to download, play, and modify.
